@@ -22,7 +22,7 @@ You need: 2 cups cold day-old rice, 2 eggs, 100 g diced ham, 1/2 cup peas and ca
 1. Heat wok on high until smoking. Add 1 tbsp oil; scramble beaten eggs 30 seconds, remove.
 2. Add remaining oil; fry garlic 20 seconds until golden, then ham and veg, 1 minute.
 3. Add rice; press flat, leave untouched 1 minute so it crisps and catches wok hei, then toss.
-4. Pour sauce around the wok edge, toss 1 minute. Fold in egg, spring onions and chilli crisp, and serve straight from the wok, steaming and smoky.
+4. Pour sauce around the wok edge, toss 1 minute. Fold in egg, spring onions and chilli crisp, and serve straight from the wok.
 
 Variations: kimchi plus a fried egg on top; or pineapple and cashews for sweet-sour crunch.
 Tips: use day-old rice, grains rubbed apart by hand; wok smoking hot before the oil goes in; never pour sauce onto cold rice -- it turns soggy."""
