@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/yyzasd/seriously-upgraded-fried-rice-recipe/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 [![reward](https://make.fun/badge/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e/yyzasd/seriously-upgraded-fried-rice-recipe/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e)
 
-**Smoky Garlic-Chilli Egg Fried Rice** — day-old rice crisped in a smoking-hot wok, eggs scrambled first and folded back in, a pre-mixed soy-oyster sauce poured around the wok's edge so it sizzles instead of soaking, with chilli crisp, spring onions and garlic. Twelve minutes, serves two, and the grains stay separate, smoky and never soggy. The program in this repository writes that recipe to `/output/entry.txt`, as the bounty requires.
+**Gochujang-Honey Chicken Fried Rice** — chicken thigh marinated in a sweet-spicy gochujang and honey sauce and seared until charred, kimchi fried until its edges caramelise, day-old rice crisped in a smoking-hot wok, finished with a fried egg, sesame and lime. Fifteen minutes, serves two, and the grains stay separate, smoky and never soggy. The program in this repository writes that recipe to `/output/entry.txt`, as the bounty requires.
 
 ## Run it
 
